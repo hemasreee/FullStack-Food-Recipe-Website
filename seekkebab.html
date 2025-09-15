@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Food Website</title>
+    <link rel="stylesheet" href="index.css">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Abril+Fatface&family=Catamaran:wght@200&family=Courgette&family=Edu+TAS+Beginner:wght@700&family=Lato:wght@300;900&family=Mukta:wght@700&family=Mulish:wght@300&family=Open+Sans&family=PT+Sans:ital,wght@1,700&family=Poppins:wght@300&family=Raleway:wght@100&family=Roboto&family=Roboto+Condensed:wght@700&family=Roboto+Slab&display=swap"
+        rel="stylesheet">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Abril+Fatface&family=Catamaran:wght@200&family=Courgette&family=Dancing+Script:wght@700&family=Edu+TAS+Beginner:wght@700&family=Lato:wght@300;900&family=Mukta:wght@700&family=Mulish:wght@300&family=Open+Sans&family=PT+Sans:ital,wght@1,700&family=Poppins:wght@300&family=Raleway:wght@100&family=Roboto&family=Roboto+Condensed:wght@700&family=Roboto+Slab&display=swap"
+        rel="stylesheet">
+    <script src="https://kit.fontawesome.com/f30fac2c61.js" crossorigin="anonymous"></script>
+
+
+
+    <style>
+
+        .boxx{
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding-top: 120px;
+        }
+    .Recipe-information {
+    max-width: 800px;
+
+    
+    background-color: #C4C3D0;
+    border-radius: 8px;
+    box-shadow: 0 0 15px rgba(0, 0, 0, 0.1);
+    overflow: hidden;
+}
+
+.recipe-img img {
+    width: 95%;
+    height:fit-content;
+    object-fit: cover;
+    border-radius: 8px 8px 8px 8px;
+}
+
+.Recipe-information {
+    padding: 20px;
+}
+
+h1, h2, h3 {
+    color: #2c3e50;
+}
+
+.description {
+    color: #555;
+    line-height: 1.6;
+}
+
+.Recipe-prep-time ul {
+    list-style: none;
+    padding: 0;
+}
+
+.Recipe-prep-time li {
+    margin-bottom: 8px;
+    color: #555;
+}
+
+.ingredients {
+    list-style: none;
+    padding: 0;
+}
+
+.ingredients li {
+    margin-bottom: 6px;
+    color: #333;
+}
+
+.instructions, .nutrition-step {
+    margin-top: 20px;
+}
+
+.instructions .item, .nutrition-step .item {
+    margin-bottom: 15px;
+}
+
+.instructions .num, .nutrition-step .num {
+    font-size: 18px;
+    font-weight: bold;
+    margin-right: 10px;
+    color: #2c3e50;
+}
+
+.nutrition-table {
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.nutrition-table .item {
+    flex: 1;
+    text-align: center;
+    padding: 15px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    margin: 5px;
+    background-color: #ecf0f1;
+}
+
+.nutrition-table .amount {
+    font-weight: bold;
+    color: #e74c3c;
+}
+
+/* Add some spacing and styling to the HR elements */
+hr {
+    border: 0;
+    height: 1px;
+    background: #ddd;
+    margin: 20px 0;
+}
+
+/* Add a subtle box-shadow to recipe steps for a card-like appearance */
+.recipe-step, .nutrition-step {
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    padding: 20px;
+    border-radius: 8px;
+    background-color: #fff;
+    margin-bottom: 20px;
+}
+
+/* Responsive design */
+@media screen and (max-width: 600px) {
+    .container {
+        border-radius: 0;
+        box-shadow: none;
+    }
+}
+
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+        <nav>
+            <div class="logo">
+                <h1>Recipiora</h1>
+            </div>
+
+            <ul>
+                <a href="index.html">Home</a>
+                <a id="foods" href="index.html">Food</a>
+                <a id="dishes" href="index.html">Best Dishes</a>
+                <a id="liked" href="login.html">Login</a>
+    
+            </ul>
+        </nav>
+</div>
+        <div class="boxx">
+
+        <div class="container" style="display: flex;
+        justify-content: space-evenly;">
+            <div class="recipe-img" style="display: flex;
+            align-items: space-evenly;">
+                <img src="recipe_pages/seekhkebab.jpeg" alt="">
+
+            </div>
+<div>
+    <div class="Recipe-information">
+        <h1>Homemade Seekh Kebab Recipe</h1>
+        <p class="description">Seekh Kabab is a flavorful South 
+            Asian dish made with spiced minced meat, shaped around skewers, and 
+            grilled to perfection. These kebabs are juicy, aromatic, and make a 
+            delicious appetizer or main course.</p>
+
+        <div class="Recipe-prep-time">
+            <h3>
+            Preparation-time
+            </h3>
+            <ul>
+                <li><span>Total</span>: Approximately 25 minutes</li>
+                <li><span>Preparation</span>: 15 minutes</li>
+                <li><span>Cooking</span>: 10 minutes</li>
+            </ul>
+            
+        </div>
+        <div class="recipe_step">
+            <h2>Ingredients</h2>
+            <ul class="ingredients">
+                <li><span> 500g ground lamb or beef </span></li>
+                <li><span> 1 medium onion, finely chopped </span></li>
+                <li><span> 2 cloves garlic, minced </span></li>
+                <li><span> 1-inch piece of ginger, grated </span></li>
+                <li><span> 2 green chilies, finely chopped (adjust according to spice preference) </span></li>
+                <li><span> 2 tablespoons chopped fresh cilantro (coriander) </span></li>
+                <li><span> 1 tablespoon chopped fresh mint leaves </span></li>
+                <li><span> 1 teaspoon ground cumin </span></li>
+                <li><span> 1 teaspoon ground coriander </span></li>
+                <li><span> 1/2 teaspoon ground paprika </span></li>
+                <li><span> 1/2 teaspoon garam masala </span></li>
+                <li><span> Salt to taste </span></li>
+                <li><span> Vegetable oil, for grilling </span></li>
+
+               
+            </ul>
+        </div>
+        <hr>
+        <div class="recipe-step">
+            <h2>Instructions</h2>
+            <div class="instructions " style="color: #2c3e50;">
+                <div class="item">
+                    <div class="num">1.</div>
+                    <p><span>Prepare the Meat Mixture</span>: In a large mixing bowl, combine 
+                        the ground meat, finely chopped onion, minced garlic, grated ginger, 
+                        chopped green chilies, chopped cilantro, chopped mint leaves, ground 
+                        cumin, ground coriander, paprika, garam masala, and salt. Mix well 
+                        until all the ingredients are evenly incorporated.</p>
+                </div>
+
+                <div class="item">
+                    <div class="num">2.</div>
+                    <p><span>Shape the Kebabs</span>:Take a small portion of the meat mixture 
+                        and shape it into a cylindrical kebab around a skewer or metal rod. 
+                        Repeat with the remaining mixture, making sure the kebabs are evenly 
+                        sized.</p>
+                </div>
+
+                <div class="item">
+                    <div class="num">3.</div>
+                    <p><span>Grill the Kebabs</span>: Preheat a grill or grill pan over 
+                        medium-high heat. Brush the kebabs lightly with vegetable oil to 
+                        prevent sticking. Place the kebabs on the grill and cook for about 
+                        8-10 minutes, turning occasionally, until they are evenly browned 
+                        and cooked through. </p>
+                </div>
+                
+                <div class="item">
+                    <div class="num">4.</div>
+                    <p><span>Serve</span>: Once cooked, remove the kebabs from the grill and 
+                        serve hot with naan bread, rice, or your favorite dipping sauce. </p>
+                </div>
+                    >
+
+            </div>
+        </div>
+        <hr>
+
+                <div class="nutrition-step" style="color: #2c3e50;">
+                    <h2>Nutrition</h2>
+                    <p class="values">The table shows nutritional
+                         values per serving without additional fillings</p>
+                         <div class="nutition-table">
+                            <div class="item">
+                                <p>Calories</p>
+                                <p class="amount">350kcal</p>
+                            </div>
+                            <div class="item">
+                                <p>Carbs</p>
+                                <p class="amount">10g</p>
+                            </div>
+                            <div class="item">
+                                <p>Protein</p>
+                                <p class="amount">12g</p>
+                            </div>
+                            <div class="item">
+                                <p>Fat</p>
+                                <p class="amount">30g</p>
+                            </div>
+                         </div>
+
+                </div>
+                
+            </div></div>
+        </div>
+    <script src="index.js"></script>
+</body>
+
+</html>

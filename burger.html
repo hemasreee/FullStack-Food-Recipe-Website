@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Food Website</title>
+    <link rel="stylesheet" href="index.css">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Abril+Fatface&family=Catamaran:wght@200&family=Courgette&family=Edu+TAS+Beginner:wght@700&family=Lato:wght@300;900&family=Mukta:wght@700&family=Mulish:wght@300&family=Open+Sans&family=PT+Sans:ital,wght@1,700&family=Poppins:wght@300&family=Raleway:wght@100&family=Roboto&family=Roboto+Condensed:wght@700&family=Roboto+Slab&display=swap"
+        rel="stylesheet">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Abril+Fatface&family=Catamaran:wght@200&family=Courgette&family=Dancing+Script:wght@700&family=Edu+TAS+Beginner:wght@700&family=Lato:wght@300;900&family=Mukta:wght@700&family=Mulish:wght@300&family=Open+Sans&family=PT+Sans:ital,wght@1,700&family=Poppins:wght@300&family=Raleway:wght@100&family=Roboto&family=Roboto+Condensed:wght@700&family=Roboto+Slab&display=swap"
+        rel="stylesheet">
+    <script src="https://kit.fontawesome.com/f30fac2c61.js" crossorigin="anonymous"></script>
+
+
+
+    <style>
+
+        .boxx{
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding-top: 120px;
+        }
+    .Recipe-information {
+    max-width: 800px;
+
+    
+    background-color: #C4C3D0;
+    border-radius: 8px;
+    box-shadow: 0 0 15px rgba(0, 0, 0, 0.1);
+    overflow: hidden;
+}
+
+.recipe-img img {
+    width: 95%;
+    height:fit-content;
+    object-fit: cover;
+    border-radius: 8px 8px 8px 8px;
+}
+
+.Recipe-information {
+    padding: 20px;
+}
+
+h1, h2, h3 {
+    color: #2c3e50;
+}
+
+.description {
+    color: #555;
+    line-height: 1.6;
+}
+
+.Recipe-prep-time ul {
+    list-style: none;
+    padding: 0;
+}
+
+.Recipe-prep-time li {
+    margin-bottom: 8px;
+    color: #555;
+}
+
+.ingredients {
+    list-style: none;
+    padding: 0;
+}
+
+.ingredients li {
+    margin-bottom: 6px;
+    color: #333;
+}
+
+.instructions, .nutrition-step {
+    margin-top: 20px;
+}
+
+.instructions .item, .nutrition-step .item {
+    margin-bottom: 15px;
+}
+
+.instructions .num, .nutrition-step .num {
+    font-size: 18px;
+    font-weight: bold;
+    margin-right: 10px;
+    color: #2c3e50;
+}
+
+.nutrition-table {
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.nutrition-table .item {
+    flex: 1;
+    text-align: center;
+    padding: 15px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    margin: 5px;
+    background-color: #ecf0f1;
+}
+
+.nutrition-table .amount {
+    font-weight: bold;
+    color: #e74c3c;
+}
+
+/* Add some spacing and styling to the HR elements */
+hr {
+    border: 0;
+    height: 1px;
+    background: #ddd;
+    margin: 20px 0;
+}
+
+/* Add a subtle box-shadow to recipe steps for a card-like appearance */
+.recipe-step, .nutrition-step {
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    padding: 20px;
+    border-radius: 8px;
+    background-color: #fff;
+    margin-bottom: 20px;
+}
+
+/* Responsive design */
+@media screen and (max-width: 600px) {
+    .container {
+        border-radius: 0;
+        box-shadow: none;
+    }
+}
+
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+        <nav>
+            <div class="logo">
+                <h1>Recipiora</h1>
+            </div>
+
+            <ul>
+                <a href="index.html">Home</a>
+                <a id="foods" href="index.html">Food</a>
+                <a id="dishes" href="index.html">Best Dishes</a>
+                <a id="liked" href="login.html">Login</a>
+    
+            </ul>
+        </nav>
+</div>
+        <div class="boxx">
+
+        <div class="container" style="display: flex;
+        justify-content: space-evenly;">
+            <div class="recipe-img" style="display: flex;
+            align-items: space-evenly;">
+                <img src="recipe_pages/burger.jpeg" alt="">
+
+            </div>
+<div>
+            <div class="Recipe-information">
+                <h1>Simple Butter Paneer Recipe</h1>
+                <p class="description">A satisfying veg burger featuring a flavorful
+                    veggie patty tucked between soft buns with crisp lettuce, juicy 
+                    tomatoes, and zesty pickles—perfect for a quick and delicious
+                     meal !!!</p>
+
+                <div class="Recipe-prep-time">
+                    <h3>
+                    Preparation-time
+                    </h3>
+                    <ul>
+                        <li><span>Total</span>: 25 minutes</li>
+                        <li><span>Preparation</span>: 15 minutes</li>
+                        <li><span>Cooking</span>: 10 minutes</li>
+                    </ul>
+                    
+                </div>
+                <div class="recipe_step">
+                    <h2>Ingredients</h2>
+                    <ul class="ingredients">
+                        <li><span> Burger buns (whole wheat or regular) </span></li>
+                        <li><span>Veggie patties (store-bought or homemade) </span></li>
+                        <li><span> Lettuce leaves </span></li>
+                        <li><span> Sliced tomatoes</span></li>
+                        <li><span> Sliced onions </span></li>
+                        <li><span> Sliced cheese (optional) </span></li>
+                        <li><span> Mayonnaise </span></li>
+                        <li><span> Mustard </span></li>
+                        <li><span> Ketchup </span></li>
+                        <li><span> Salt and pepper </span></li>
+                        <li><span> Oil for cooking </span></li>
+                    </ul>
+                </div>
+                <hr>
+                <div class="recipe-step">
+                    <h2>Instructions</h2>
+                    <div class="instructions">
+                        <div class="item">
+                            <div class="num">1.</div>
+                            <p><span>Prepare Veggie Patties</span>: If making 
+                                homemade patties, mash boiled potatoes and mix 
+                                with finely chopped vegetables (carrots, peas, 
+                                beans, corn) or use a vegetarian meat substitute.
+                                 Season with salt, pepper, and spices of your choice. 
+                                 Form into patties and pan-fry until golden brown.</p>
+                        </div>
+
+                        <div class="item">
+                            <div class="num">2.</div>
+                            <p><span>Toast the Burger Buns</span>:Slice the burger buns in half and
+                                 toast them lightly on a skillet or in the oven until golden. </p>
+                        </div>
+
+                        <div class="item">
+                            <div class="num">3.</div>
+                            <p><span>Assemble the Burger</span>: Spread mayonnaise on the bottom half 
+                                of the bun and mustard on the top half. Layer lettuce leaves on the 
+                                bottom bun. Place a cooked veggie patty on top of the lettuce. Add 
+                                sliced tomatoes and onions on top of the patty. If using cheese, place
+                                 a slice on top of the veggies. </p>
+                        </div>
+                        <div class="item">
+                            <div class="num">4.</div>
+                            <p><span>Add Condiments</span>: Drizzle ketchup over the cheese or directly on the veggies.
+                                Top with Bun: Place the top half of the bun over the fillings to complete the burger.
+                                 Serve :Your veg burger is ready to be served! Enjoy it with some extra ketchup or your favorite side dishes..</p>
+                        </div>
+                            >
+
+                    </div>
+                </div>
+                <hr>
+
+                <div class="nutrition-step" style="color: #2c3e50;">
+                    <h2>Nutrition</h2>
+                    <p class="values">The table shows nutritional
+                         values per serving without additional fillings</p>
+                         <div class="nutition-table">
+                            <div class="item">
+                                <p>Calories</p>
+                                <p class="amount">350kcal</p>
+                            </div>
+                            <div class="item">
+                                <p>Carbs</p>
+                                <p class="amount">10g</p>
+                            </div>
+                            <div class="item">
+                                <p>Protein</p>
+                                <p class="amount">12g</p>
+                            </div>
+                            <div class="item">
+                                <p>Fat</p>
+                                <p class="amount">30g</p>
+                            </div>
+                         </div>
+
+                </div>
+                
+            </div></div>
+        </div>
+    <script src="index.js"></script>
+</body>
+
+</html>
